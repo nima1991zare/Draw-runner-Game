@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Draw-runner-Game"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/Draw-runner-Game"
+url: "https://nimabuild.podu.dev/"
+abstract: "Terrain Painter - HTML5 canvas runner game where you draw the terrain your runner rides on. Single-file, zero dependencies - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - Draw-runner-Game
